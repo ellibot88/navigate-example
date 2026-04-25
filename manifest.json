@@ -1,0 +1,12 @@
+{
+  "name": "Navigate Example",
+  "id": "473b3949-28d1-4f39-9961-b3abaa8d34af",
+  "version": "1.0.0",
+  "sizing": {
+    "width": 6,
+    "height": 4
+  },
+  "description": "Example custom app demonstrating domo.navigate() — open any dashboard, page, or App Studio app from a custom app.",
+  "datasetsMapping": [],
+  "fileName": "manifest.json"
+}

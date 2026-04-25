@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navigate Example</title>
+  <link rel="stylesheet" href="app.css" />
+  <script src="https://unpkg.com/ryuu.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="hdr">
+      <h1>domo.navigate() Demo</h1>
+      <p>Click a destination below to navigate, or paste any Domo path to try it. Each button calls <code>domo.navigate(path, newTab)</code>.</p>
+    </header>
+
+    <section class="card open" data-section="dashboards">
+      <div class="section-head">
+        <div class="left">
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+               stroke-linecap="round" stroke-linejoin="round"><polyline points="9 6 15 12 9 18"/></svg>
+          <h2>Dashboards</h2>
+          <span class="count" id="dashboards-count"></span>
+        </div>
+      </div>
+      <div class="section-body">
+        <p class="hint">Standard Domo dashboard pages. Path format: <code>/page/{pageId}</code>.</p>
+        <div id="dashboards" class="grid"></div>
+      </div>
+    </section>
+
+    <section class="card open" data-section="appstudio">
+      <div class="section-head">
+        <div class="left">
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+               stroke-linecap="round" stroke-linejoin="round"><polyline points="9 6 15 12 9 18"/></svg>
+          <h2>App Studio</h2>
+          <span class="count" id="appstudio-count"></span>
+        </div>
+      </div>
+      <div class="section-body">
+        <p class="hint">App Studio multi-page applications. Path format: <code>/app-studio/{dataAppId}</code>.</p>
+        <div id="appstudio" class="grid"></div>
+      </div>
+    </section>
+
+    <section class="card open" data-section="custom">
+      <div class="section-head">
+        <div class="left">
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+               stroke-linecap="round" stroke-linejoin="round"><polyline points="9 6 15 12 9 18"/></svg>
+          <h2>Custom path</h2>
+        </div>
+      </div>
+      <div class="section-body">
+        <p class="hint">Try any internal Domo path, e.g. <code>/page/123456789</code>, <code>/profile/me</code>, or an external URL like <code>https://domo.com</code>.</p>
+        <div class="row">
+          <input id="path" type="text" placeholder="/page/75946429" value="/page/75946429" />
+          <label class="toggle">
+            <input id="newtab" type="checkbox" />
+            <span>New tab</span>
+          </label>
+          <button id="go" class="btn primary">Navigate</button>
+        </div>
+        <pre class="preview" id="preview">domo.navigate('/page/75946429', false);</pre>
+      </div>
+    </section>
+
+    <footer class="ftr">
+      <span id="env"></span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
